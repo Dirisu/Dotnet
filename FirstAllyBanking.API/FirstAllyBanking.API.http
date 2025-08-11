@@ -1,0 +1,6 @@
+@FirstAllyBanking.API_HostAddress = http://localhost:5086
+
+GET {{FirstAllyBanking.API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
